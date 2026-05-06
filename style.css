@@ -1,10 +1,10 @@
 :root {
-  --bg-color: #050505;
-  --text-primary: #ffffff;
-  --text-secondary: #94a3b8;
+  --bg-color: #ffffff;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
   --accent-gradient: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
-  --glass-bg: rgba(255, 255, 255, 0.03);
-  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-bg: rgba(0, 0, 0, 0.03);
+  --glass-border: rgba(0, 0, 0, 0.1);
   --font-main: 'Outfit', sans-serif;
 }
 
@@ -131,7 +131,7 @@ body {
   justify-content: space-between;
   align-items: center;
   z-index: 100;
-  background: rgba(5, 5, 5, 0.5);
+  background: rgba(255, 255, 255, 0.5);
   backdrop-filter: blur(10px);
 }
 
@@ -178,7 +178,7 @@ body {
 }
 
 .msg-btn:hover {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.05);
   border-color: rgba(99, 102, 241, 0.5);
   transform: translateY(-3px);
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
